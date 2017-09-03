@@ -24,6 +24,9 @@ BOSH + warden
 1. Deploy BOSH director from jumpbox. See here: http://bosh.io/docs/init-google.html
 
    ```
+   mkdir ~/workspace
+   git clone https://github.com/cloudfoundry/bosh-deployment ~/workspace/bosh-deployment
+
    mkdir -p ~/deployments/gcp
    cf ~/deployments/gcp
 
