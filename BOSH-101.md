@@ -44,6 +44,8 @@ BOSH + warden
        -v tags=[internal] \
        -v network=bosh \
        -v subnetwork=bosh-us-east1
+   
+   bosh alias-env gcp -e 10.0.0.6 --ca-cert <(bosh int ./creds.yml --path /director_ssl/ca)
    ```
 
 1. Deploy BOSH + warden CPI to that bosh director
