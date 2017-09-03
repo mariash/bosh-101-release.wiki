@@ -12,14 +12,14 @@ BOSH + warden
 
 1. On jumpbox get latest bosh cli: http://bosh.io/docs/cli-v2.html
 
-```
-wget https://s3.amazonaws.com/bosh-cli-artifacts/bosh-cli-2.0.28-linux-amd64
+  ```
+  wget https://s3.amazonaws.com/bosh-cli-artifacts/bosh-cli-2.0.28-linux-amd64
 
-sudo gem uninstall bosh_cli
-sudo rm /usr/bin/bosh2
-mv bosh-cli-2.0.28-linux-amd64 /usr/local/bin/bosh
-chmod +x /usr/local/bin/bosh
-```
+  sudo gem uninstall bosh_cli
+  sudo rm /usr/bin/bosh2
+  mv bosh-cli-2.0.28-linux-amd64 /usr/local/bin/bosh
+  chmod +x /usr/local/bin/bosh
+  ```
 
 1. Deploy BOSH director from jumpbox. See here: http://bosh.io/docs/init-google.html
 
