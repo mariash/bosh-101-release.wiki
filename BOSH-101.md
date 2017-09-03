@@ -8,18 +8,18 @@ BOSH + warden
 
 1. Prepare GCP environment and deploy jumpbox (bosh-bastion). See: https://github.com/cloudfoundry-incubator/bosh-google-cpi-release/blob/master/docs/bosh/README.md
 
-  NOTE: Replace hashicorp/terraform:light with hashicorp/terraform:0.9.9 as per this issue: https://github.com/cloudfoundry-incubator/bosh-google-cpi-release/issues/222
+   NOTE: Replace hashicorp/terraform:light with hashicorp/terraform:0.9.9 as per this issue: https://github.com/cloudfoundry-incubator/bosh-google-cpi-release/issues/222
 
 1. On jumpbox get latest bosh cli: http://bosh.io/docs/cli-v2.html
 
-  ```
-  wget https://s3.amazonaws.com/bosh-cli-artifacts/bosh-cli-2.0.28-linux-amd64
+   ```
+   wget https://s3.amazonaws.com/bosh-cli-artifacts/bosh-cli-2.0.28-linux-amd64
 
-  sudo gem uninstall bosh_cli
-  sudo rm /usr/bin/bosh2
-  mv bosh-cli-2.0.28-linux-amd64 /usr/local/bin/bosh
-  chmod +x /usr/local/bin/bosh
-  ```
+   sudo gem uninstall bosh_cli
+   sudo rm /usr/bin/bosh2
+   mv bosh-cli-2.0.28-linux-amd64 /usr/local/bin/bosh
+   chmod +x /usr/local/bin/bosh
+   ```
 
 1. Deploy BOSH director from jumpbox. See here: http://bosh.io/docs/init-google.html
 
