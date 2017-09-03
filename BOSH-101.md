@@ -22,7 +22,7 @@ chmod +x /usr/local/bin/bosh
 
 1. Deploy BOSH director from jumpbox. See here: http://bosh.io/docs/init-google.html
 
-```
+   ```
 mkdir -p ~/deployments/gcp
 cf ~/deployments/gcp
 
