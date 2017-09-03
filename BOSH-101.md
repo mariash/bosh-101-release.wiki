@@ -10,10 +10,12 @@ BOSH + warden
 
    NOTE: Replace hashicorp/terraform:light with hashicorp/terraform:0.9.9 as per this issue: https://github.com/cloudfoundry-incubator/bosh-google-cpi-release/issues/222
 
+1. On jumpbox get latest bosh cli: http://bosh.io/docs/cli-v2.html
+
 1. Deploy BOSH director from jumpbox. See here: http://bosh.io/docs/init-google.html
   NOTE: on jumpbox bosh CLI v2 is available as bosh2.
 ```
-bosh2 create-env ~/workspace/bosh-deployment/bosh.yml \
+bosh create-env ~/workspace/bosh-deployment/bosh.yml \
     --state=state.json \
     --vars-store=creds.yml \
     -o ~/workspace/bosh-deployment/gcp/cpi.yml \
