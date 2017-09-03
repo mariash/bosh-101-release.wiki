@@ -51,4 +51,16 @@ BOSH + warden
    export BOSH_CLIENT_SECRET=`bosh int ./creds.yml --path /admin_password`   
    ```
 
+1. Update cloud config:
+
+   ```
+   bosh update-cloud-config ~/workspace/bosh-deployment/gcp/cloud-config.yml \
+   -v zone=us-east1-d \
+   -v tags=[internal] \
+   -v internal_cidr=10.0.0.0/24 \
+   -v internal_gw=10.0.0.1 \
+   -v network=bosh \
+   -v subnetwork=bosh-us-east1
+   ```
+
 1. Deploy BOSH + warden CPI to that bosh director
