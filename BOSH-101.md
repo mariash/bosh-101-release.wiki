@@ -54,7 +54,7 @@ BOSH + warden
 1. Update cloud config:
 
    ```
-   bosh update-cloud-config ~/workspace/bosh-deployment/gcp/cloud-config.yml \
+   bosh -e gcp update-cloud-config ~/workspace/bosh-deployment/gcp/cloud-config.yml \
    -v zone=us-east1-d \
    -v tags=[internal] \
    -v internal_cidr=10.0.0.0/24 \
