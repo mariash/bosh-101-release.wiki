@@ -15,6 +15,10 @@ BOSH + warden
 1. Deploy BOSH director from jumpbox. See here: http://bosh.io/docs/init-google.html
   NOTE: on jumpbox bosh CLI v2 is available as bosh2.
 ```
+
+mkdir -p ~/deployments/gcp
+cf ~/deployments/gcp
+
 bosh create-env ~/workspace/bosh-deployment/bosh.yml \
     --state=state.json \
     --vars-store=creds.yml \
