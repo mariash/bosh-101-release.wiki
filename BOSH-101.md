@@ -1,5 +1,3 @@
-Welcome to the bosh-101-release wiki!
-
 # Architecture of bosh-101
 
 BOSH + gcp
