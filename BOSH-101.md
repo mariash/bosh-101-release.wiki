@@ -86,8 +86,8 @@ BOSH-101 environment is deployed to GCP. It is managed by single BOSH director. 
    chmod 600 ~/.ssh/jumpbox.key
    ```
 
-1. To ssh to BOSH-lite VM:
+1. To ssh to BOSH-lite VM (e.g. 10.0.0.4):
 
    ```
-   ssh -i ~/.ssh/google_compute_engine -tt <BOSH_BASTION_USER>@<BOSH_BASTION_IP> ssh -i /home/maria/deployments/gcp/jumpbox.key -tt jumpbox@10.0.0.4
+   ssh -i ~/.ssh/google_compute_engine -tt <BOSH_BASTION_USER>@<BOSH_BASTION_IP> ssh -i /home/<BOSH_BASTION_USER>/.ssh/jumpbox.key -tt jumpbox@10.0.0.4
    ```
