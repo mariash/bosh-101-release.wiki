@@ -34,6 +34,7 @@ BOSH + warden
        --state=state.json \
        --vars-store=creds.yml \
        -o ~/workspace/bosh-deployment/gcp/cpi.yml \
+       -o ~/workspace/bosh-deployment/jumpbox-user.yml \
        -v director_name=bosh \
        -v internal_cidr=10.0.0.0/24 \
        -v internal_gw=10.0.0.1 \
