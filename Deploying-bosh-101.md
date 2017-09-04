@@ -61,6 +61,9 @@
 
 1. Deploy VMs with BOSH + warden CPI to that BOSH director:
    ```
+   bosh create-release
+   bosh -e bosh-101 upload-release
+
    bosh -e bosh-101 -d bosh-101-classroom deploy ./deployment/bosh-101-classroom.yml \
     --vars-file=./deployment/bosh-101-vars.yml \
     -o ~/workspace/bosh-deployment/bosh-lite.yml \
