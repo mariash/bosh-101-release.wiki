@@ -34,17 +34,18 @@ BOSH + warden
        --state=state.json \
        --vars-store=creds.yml \
        -o ~/workspace/bosh-deployment/gcp/cpi.yml \
+       -o ~/workspace/bosh-deployment/gcp/service-account.yml \
        -o ~/workspace/bosh-deployment/jumpbox-user.yml \
        -v director_name=bosh \
        -v internal_cidr=10.0.0.0/24 \
        -v internal_gw=10.0.0.1 \
        -v internal_ip=10.0.0.6 \
-       --var-file gcp_credentials_json=~/deployments/gcp/cf-sandbox-mshaldibina-a5788149acec.json \
        -v project_id=cf-sandbox-mshaldibina \
+       -v service_account=terraform@${project_id}.iam.gserviceaccount.com \
        -v zone=us-east1-d \
-       -v tags=[internal] \
+       -v tags=[internal,no-ip] \
        -v network=bosh \
-       -v subnetwork=bosh-us-east1
+       -v subnetwork=bosh-us-east
    
    bosh alias-env gcp -e 10.0.0.6 --ca-cert <(bosh int ./creds.yml --path /director_ssl/ca)
    
