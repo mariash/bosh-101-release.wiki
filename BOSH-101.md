@@ -27,12 +27,9 @@ BOSH + warden
    mkdir ~/workspace
    git clone https://github.com/cloudfoundry/bosh-deployment ~/workspace/bosh-deployment
 
-   mkdir -p ~/deployments/gcp
-   cf ~/deployments/gcp
-
    bosh create-env ~/workspace/bosh-deployment/bosh.yml \
-       --state=state.json \
-       --vars-store=creds.yml \
+       --state=~/deployments/bosh-101/state.json \
+       --vars-store=~/deployments/bosh-101/creds.yml \
        -o ~/workspace/bosh-deployment/gcp/cpi.yml \
        -o ~/workspace/bosh-deployment/gcp/service-account.yml \
        -o ~/workspace/bosh-deployment/jumpbox-user.yml \
