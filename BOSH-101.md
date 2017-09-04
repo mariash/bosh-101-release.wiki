@@ -75,7 +75,7 @@ BOSH-101 environment is deployed to GCP. It is managed by single BOSH director. 
     -o ./deployment/bosh-101-ops.yml \
     -v students_count=2
    ```
-   * where bosh-101-vars.yml is list of deployment variables (available in lastpass).
+   * where bosh-101-vars.yml is the list of deployment variables (available in lastpass).
    * where 2 is the number of students, VMs with BOSH installed on them.
 
 1. Save jumpbox SSH private key on jumpbox VM (currently in lastpass): 
