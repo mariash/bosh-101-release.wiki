@@ -67,7 +67,16 @@ BOSH + warden
    bosh -e bosh-101 upload-stemcell https://bosh.io/d/stemcells/bosh-google-kvm-ubuntu-trusty-go_agent
    ```
 
-1. Deploy BOSH + warden CPI to that bosh director
+1. Deploy VMs with BOSH + warden CPI to that BOSH director:
+   ```
+   bosh -e bosh-101 -d bosh-101-classroom deploy ./deployment/bosh-101-classroom.yml \
+    --vars-file=./deployment/bosh-101-vars.yml \
+    -o ~/workspace/bosh-deployment/bosh-lite.yml \
+    -o ~/workspace/bosh-deployment/bosh-lite-runc.yml \
+    -o ~/workspace/bosh-deployment/jumpbox-user.yml \
+    -o ./deployment/bosh-101-ops.yml \
+    -v students_count=$1
+   ```
 
 1. To ssh to BOSH-lite VM:
 
