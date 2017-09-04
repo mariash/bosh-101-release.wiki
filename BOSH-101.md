@@ -91,3 +91,4 @@ BOSH-101 environment is deployed to GCP. It is managed by single BOSH director. 
    ```
    ssh -i ~/.ssh/google_compute_engine -tt <BOSH_BASTION_USER>@<BOSH_BASTION_IP> ssh -i /home/<BOSH_BASTION_USER>/.ssh/jumpbox.key -tt jumpbox@10.0.0.4
    ```
+  or you can use `./scripts/ssh 10.0.0.4`
