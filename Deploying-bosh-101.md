@@ -19,27 +19,7 @@
    mkdir ~/workspace
    git clone https://github.com/cloudfoundry/bosh-deployment ~/workspace/bosh-deployment
 
-   bosh create-env ~/workspace/bosh-deployment/bosh.yml \
-       --state=~/deployments/bosh-101/state.json \
-       --vars-store=~/deployments/bosh-101/creds.yml \
-       -o ~/workspace/bosh-deployment/gcp/cpi.yml \
-       -o ~/workspace/bosh-deployment/gcp/service-account.yml \
-       -o ~/workspace/bosh-deployment/jumpbox-user.yml \
-       -v director_name=bosh-101 \
-       -v internal_cidr=10.0.0.0/24 \
-       -v internal_gw=10.0.0.1 \
-       -v internal_ip=10.0.0.6 \
-       -v project_id=cf-sandbox-mshaldibina \
-       -v service_account=terraform@${project_id}.iam.gserviceaccount.com \
-       -v zone=us-east1-d \
-       -v tags=[internal,no-ip] \
-       -v network=bosh \
-       -v subnetwork=bosh-us-east
-   
-   bosh alias-env bosh-101 -e 10.0.0.6 --ca-cert <(bosh int ./creds.yml --path /director_ssl/ca)
-   
-   export BOSH_CLIENT=admin
-   export BOSH_CLIENT_SECRET=`bosh int ./creds.yml --path /admin_password`   
+   ./scripts/create-env
    ```
 
 1. Update cloud config:
