@@ -33,7 +33,7 @@ BOSH + warden
        -o ~/workspace/bosh-deployment/gcp/cpi.yml \
        -o ~/workspace/bosh-deployment/gcp/service-account.yml \
        -o ~/workspace/bosh-deployment/jumpbox-user.yml \
-       -v director_name=bosh \
+       -v director_name=bosh-101 \
        -v internal_cidr=10.0.0.0/24 \
        -v internal_gw=10.0.0.1 \
        -v internal_ip=10.0.0.6 \
