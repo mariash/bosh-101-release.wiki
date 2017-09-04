@@ -75,10 +75,19 @@ BOSH-101 environment is deployed to GCP. It is managed by single BOSH director. 
     -o ./deployment/bosh-101-ops.yml \
     -v students_count=2
    ```
+   where bosh-101-vars.yml is list of deployment variables (available in lastpass).
    where 2 is the number of students, VMs with BOSH installed on them.
+
+1. Save jumpbox SSH private key on jumpbox VM (currently in lastpass): 
+
+   ```
+   gcloud compute ssh bosh-bastion
+   vim ~/.ssh/jumpbox.key
+   chmod 600 ~/.ssh/jumpbox.key
+   ```
 
 1. To ssh to BOSH-lite VM:
 
    ```
-   ssh -i ~/.ssh/google_compute_engine -tt maria@104.196.61.84 ssh -i /home/maria/deployments/gcp/jumpbox.key -tt jumpbox@10.0.0.4
+   ssh -i ~/.ssh/google_compute_engine -tt <BOSH_BASTION_USER>@<BOSH_BASTION_IP> ssh -i /home/maria/deployments/gcp/jumpbox.key -tt jumpbox@10.0.0.4
    ```
