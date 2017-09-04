@@ -44,7 +44,7 @@ BOSH + warden
        -v network=bosh \
        -v subnetwork=bosh-us-east
    
-   bosh alias-env gcp -e 10.0.0.6 --ca-cert <(bosh int ./creds.yml --path /director_ssl/ca)
+   bosh alias-env bosh-101 -e 10.0.0.6 --ca-cert <(bosh int ./creds.yml --path /director_ssl/ca)
    
    export BOSH_CLIENT=admin
    export BOSH_CLIENT_SECRET=`bosh int ./creds.yml --path /admin_password`   
@@ -53,7 +53,7 @@ BOSH + warden
 1. Update cloud config:
 
    ```
-   bosh -e gcp update-cloud-config ~/workspace/bosh-deployment/gcp/cloud-config.yml \
+   bosh -e bosh-101 update-cloud-config ~/workspace/bosh-deployment/gcp/cloud-config.yml \
        -v zone=us-east1-d \
        -v tags=[internal] \
        -v internal_cidr=10.0.0.0/24 \
