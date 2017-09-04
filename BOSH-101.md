@@ -75,7 +75,7 @@ BOSH + warden
     -o ~/workspace/bosh-deployment/bosh-lite-runc.yml \
     -o ~/workspace/bosh-deployment/jumpbox-user.yml \
     -o ./deployment/bosh-101-ops.yml \
-    -v students_count=$1
+    -v students_count=2
    ```
 
 1. To ssh to BOSH-lite VM:
