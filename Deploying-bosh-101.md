@@ -80,6 +80,5 @@
 1. To ssh to BOSH-lite VM (e.g. 10.0.0.4):
 
    ```
-   ssh -i ~/.ssh/google_compute_engine -tt <BOSH_BASTION_USER>@<BOSH_BASTION_IP> ssh -i /home/<BOSH_BASTION_USER>/.ssh/jumpbox.key -tt jumpbox@10.0.0.4
+   GATEWAY_USER=<BASTION_USER> GATEWAY_SSH_KEY=~/.ssh/google_compute_engine GATEWAY_HOST=<BASTION_IP> ./scripts/ssh 10.0.0.4
    ```
-   or you can use `./scripts/ssh 10.0.0.4`
