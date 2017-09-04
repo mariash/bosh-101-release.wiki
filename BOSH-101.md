@@ -68,3 +68,9 @@ BOSH + warden
    ```
 
 1. Deploy BOSH + warden CPI to that bosh director
+
+1. To ssh to BOSH-lite VM:
+
+   ```
+   ssh -i ~/.ssh/google_compute_engine -tt maria@104.196.61.84 ssh -i /home/maria/deployments/gcp/jumpbox.key -tt jumpbox@10.0.0.4
+   ```
