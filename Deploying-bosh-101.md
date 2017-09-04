@@ -64,15 +64,9 @@
    bosh create-release
    bosh -e bosh-101 upload-release
 
-   bosh -e bosh-101 -d bosh-101-classroom deploy ./deployment/bosh-101-classroom.yml \
-    --vars-file=./deployment/bosh-101-vars.yml \
-    -o ~/workspace/bosh-deployment/bosh-lite.yml \
-    -o ~/workspace/bosh-deployment/bosh-lite-runc.yml \
-    -o ~/workspace/bosh-deployment/jumpbox-user.yml \
-    -o ./deployment/bosh-101-ops.yml \
-    -v students_count=2
+   ./scripts/deploy-classroom 2
    ```
-   * where `bosh-101-vars.yml` is the list of deployment variables (available in lastpass).
+   * this script requires `bosh-101-vars.yml` file to exists with the list of deployment variables (available in lastpass).
    * where 2 is the number of students, VMs with BOSH installed on them.
 
 1. Save jumpbox SSH private key on jumpbox VM (currently in lastpass): 
