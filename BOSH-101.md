@@ -77,6 +77,7 @@ BOSH + warden
     -o ./deployment/bosh-101-ops.yml \
     -v students_count=2
    ```
+   where 2 is the number of students, VMs with BOSH installed on them.
 
 1. To ssh to BOSH-lite VM:
 
