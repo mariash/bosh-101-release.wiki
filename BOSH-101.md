@@ -64,5 +64,10 @@ BOSH + warden
        -v network=bosh \
        -v subnetwork=bosh-us-east1
    ```
+1. Upload stemcell:
+
+   ```
+   bosh upload-stemcell -e gcp https://bosh.io/d/stemcells/bosh-google-kvm-ubuntu-trusty-go_agent
+   ```
 
 1. Deploy BOSH + warden CPI to that bosh director
